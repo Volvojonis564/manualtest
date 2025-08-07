@@ -1,51 +1,52 @@
 {
-  "vehicle-example": [
-    {
-      "id": "Warning1",
-      "name": "Dangerous Hydrogen Levels",
-      "type": "Warning",
-      "file": "Warning1.md"
-    },
-     {
-      "id": "caution1",
-      "name": "low temp",
-      "type": "caution",
-      "file": "caution1.md"
-    },
-     {
-      "id": "caution2",
-      "name": "Low Hydrogen",
-      "type": "caution",
-      "file": "caution2.md"
-    },
-    {
-      "id": "someimportant",
-      "name": "Important",
-      "type": "Important",
-      "file": "someimportant.md"
-    },
-    {
-      "id": "test",
-      "name": "1. fueling",
-      "type": "chapter",
-      "file": "test.md"
-    },
-    {
-      "id": "test",
-      "name": "2. testing",
-      "type": "chapter",
-      "file": "test.md"
-    },
-    {
-      "id": "test",
-      "name": "3. driving",
-      "type": "chapter",
-      "file": "test.md"
-    },
-    {
-      "id": "abbreviations2",
-      "name": "abbreviatons",
-      "file": "yes.md"
-    }
-    
-  ],
+"vehicle-example": [
+{
+  "id": "Warning1",
+  "name": "Dangerous Hydrogen Levels",
+  "type": "Warning",
+  "file": "Warning1.md"
+},
+  {
+  "id": "caution1",
+  "name": "low temp",
+  "type": "caution",
+  "file": "caution1.md"
+},
+  {
+  "id": "caution2",
+  "name": "Low Hydrogen",
+  "type": "caution",
+  "file": "caution2.md"
+},
+{
+  "id": "someimportant",
+  "name": "Important",
+  "type": "Important",
+  "file": "someimportant.md"
+},
+{
+  "id": "test",
+  "name": "1. fueling",
+  "type": "chapter",
+  "file": "test.md"
+},
+{
+  "id": "test",
+  "name": "2. testing",
+  "type": "chapter",
+  "file": "test.md"
+},
+{
+  "id": "test",
+  "name": "3. driving",
+  "type": "chapter",
+  "file": "test.md"
+},
+{
+  "id": "abbreviations2",
+  "name": "abbreviatons",
+  "file": "yes.md"
+}
+
+]
+}
